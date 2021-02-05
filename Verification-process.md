@@ -1,2 +1,2 @@
 # You need an alternative YouTube account
-## Make a Discord account and verify this alternative YouTube account. Record you doing a survey or other thing. And then submit it to moderators, must show whole screen plus date and time. We keep that your account has used that survey already and makes sure that your account is not too new.
+## Make a Discord account and verify this alternative YouTube account. Record you doing a survey or other thing. And then submit it to moderators, must show whole screen plus date and time. We have a database of users that have completed this verification for each offer. You cannot use alts in the Discord as this can get you banned.
