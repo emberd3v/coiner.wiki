@@ -1,0 +1,2 @@
+# Our moderators work hard on privacy.
+## Privacy is our main concern as in the modern day, it’s super easy to steal and compromise data. So we have a system in place for our advertisers that use our website to advertise their product as offers so that your computer and information is safe. If you have any concerns shoot us an email @ denn@execs.com
